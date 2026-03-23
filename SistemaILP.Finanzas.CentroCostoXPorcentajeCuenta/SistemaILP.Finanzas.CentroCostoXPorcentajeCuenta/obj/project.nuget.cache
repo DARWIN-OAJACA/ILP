@@ -1,0 +1,66 @@
+{
+  "version": 2,
+  "dgSpecHash": "1edEKJyy/BM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\doajaca\\.nuget\\packages\\blazored.fluentvalidation\\2.1.0\\blazored.fluentvalidation.2.1.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\entityframework\\6.0.2\\entityframework.6.0.2.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\fluentvalidation\\11.4.0\\fluentvalidation.11.4.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\freeredis\\0.3.0\\freeredis.0.3.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\microsoft.identitymodel.logging\\6.8.0\\microsoft.identitymodel.logging.6.8.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\microsoft.identitymodel.protocols.wstrust\\6.8.0\\microsoft.identitymodel.protocols.wstrust.6.8.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\microsoft.identitymodel.tokens\\6.8.0\\microsoft.identitymodel.tokens.6.8.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\microsoft.identitymodel.tokens.saml\\6.8.0\\microsoft.identitymodel.tokens.saml.6.8.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\microsoft.identitymodel.xml\\6.8.0\\microsoft.identitymodel.xml.6.8.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\mudblazor\\8.6.0\\mudblazor.8.6.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\newtonsoft.json\\6.0.4\\newtonsoft.json.6.0.4.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\sistemailp.herramientas\\1.1.39\\sistemailp.herramientas.1.1.39.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\sistemailp.ui.core\\1.4.5\\sistemailp.ui.core.1.4.5.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.duplex\\6.0.0\\system.servicemodel.duplex.6.0.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.federation\\6.0.0\\system.servicemodel.federation.6.0.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.http\\6.0.0\\system.servicemodel.http.6.0.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.netframingbase\\6.0.0\\system.servicemodel.netframingbase.6.0.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.nettcp\\6.0.0\\system.servicemodel.nettcp.6.0.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.primitives\\6.0.0\\system.servicemodel.primitives.6.0.0.nupkg.sha512",
+    "C:\\Users\\doajaca\\.nuget\\packages\\system.servicemodel.security\\6.0.0\\system.servicemodel.security.6.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"EntityFramework 6.0.2\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+      "libraryId": "EntityFramework",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"Newtonsoft.Json 6.0.4\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+      "libraryId": "Newtonsoft.Json",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    },
+    {
+      "code": "NU1701",
+      "level": "Warning",
+      "message": "El paquete \"SistemaILP.Herramientas 1.1.39\" se restauró con \".NETFramework,Version=v4.6.1, .NETFramework,Version=v4.6.2, .NETFramework,Version=v4.7, .NETFramework,Version=v4.7.1, .NETFramework,Version=v4.7.2, .NETFramework,Version=v4.8, .NETFramework,Version=v4.8.1\" en lugar de la plataforma de destino del proyecto \"net8.0\". Puede que el paquete no sea totalmente compatible con el proyecto.",
+      "projectPath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\doajaca\\source\\repos\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj",
+      "libraryId": "SistemaILP.Herramientas",
+      "targetGraphs": [
+        "net8.0"
+      ]
+    }
+  ]
+}

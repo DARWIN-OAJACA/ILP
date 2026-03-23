@@ -1,0 +1,8 @@
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj.AssemblyReference.cache
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.AssemblyInfoInputs.cache
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.AssemblyInfo.cs
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.csproj.CoreCompileInputs.cache
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\doajaca\source\repos\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta\obj\Debug\net8.0\SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.MvcApplicationPartsAssemblyInfo.cache

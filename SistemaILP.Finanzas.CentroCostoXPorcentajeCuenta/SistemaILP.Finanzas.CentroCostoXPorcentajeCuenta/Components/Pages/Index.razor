@@ -1,0 +1,86 @@
+
+@page "/finanzas/centro-costo-porcentaje-cuenta"
+@using SistemaILP.Finanzas.CentroCostoXPorcentajeCuenta.Models.Dtos
+@inject NavigationManager Nav
+
+<h3>Centro Costo x % Cuenta - Lista</h3>
+
+<div class="mb-2">
+    <input class="form-control" placeholder="Centro de Costo (código o nombre)" @bind="filter.CentroCostoTexto" />
+    <input class="form-control mt-1" placeholder="Grupo (código o nombre)" @bind="filter.GrupoTexto" />
+    <div class="form-check mt-1">
+        <input class="form-check-input" type="checkbox" id="soloActivos" @bind="filter.SoloActivos" />
+        <label class="form-check-label" for="soloActivos">Ver Activos (EstadoId = 1)</label>
+    </div>
+    <button class="btn btn-primary mt-2" @onclick="Buscar">Buscar</button>
+    <button class="btn btn-secondary mt-2 ms-2" @onclick="Agregar">Agregar</button>
+</div>
+
+<table class="table table-bordered">
+    <thead>
+        <tr>
+            <th></th>
+            <th>Centro Costo</th>
+            <th>Grupo</th>
+            <th>Mes</th>
+            <th>Recibe</th>
+            <th>Reparte</th>
+            <th>% Fijo</th>
+            <th>% Var</th>
+            <th>FechaMod</th>
+            <th>Estado</th>
+        </tr>
+    </thead>
+    <tbody>
+        @if (loading)
+        {
+            <tr><td colspan="10">Cargando...</td></tr>
+        }
+        else if (data.Items.Count == 0)
+        {
+            <tr><td colspan="10">Sin resultados.</td></tr>
+        }
+        else
+        {
+            @foreach (var r in data.Items)
+            {
+                <tr>
+                    <td>
+                        <button class="btn btn-sm btn-outline-primary" @onclick="(() => Editar(r.CtrCtoPctId))">Editar</button>
+                    </td>
+                    <td><b>@r.CentroCostoCodigo</b><div class="text-muted">@r.CentroCostoNombre</div></td>
+                    <td><b>@r.GrupoCodigo</b><div class="text-muted">@r.GrupoNombre</div></td>
+                    <td>@r.Mes</td>
+                    <td>@(r.Recibe?"Sí":"No")</td>
+                    <td>@(r.Reparte?"Sí":"No")</td>
+                    <td class="text-end">@r.PorcentajeFijo.ToString("0.00")</td>
+                    <td class="text-end">@r.PorcentajeVar.ToString("0.00")</td>
+                    <td>@r.FechaMod.ToString("yyyy-MM-dd HH:mm")</td>
+                    <td>@(r.EstadoId==1?"Activo":r.EstadoId.ToString())</td>
+                </tr>
+            }
+        }
+    </tbody>
+</table>
+
+@code{
+    private CentroCostoPctListFilter filter = new();
+    private PagedResult<CentroCostoPctListItem> data = new();
+    private bool loading;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Buscar();
+    }
+
+    private async Task Buscar()
+    {
+        loading = true;
+        data = await Service.GetListAsync(filter);
+        loading = false;
+        StateHasChanged();
+    }
+
+    private void Agregar() => Nav.NavigateTo("/finanzas/centro-costo-porcentaje-cuenta/agregar");
+    private void Editar(int id) => Nav.NavigateTo($"/finanzas/centro-costo-porcentaje-cuenta/modificar/{id}");
+}
